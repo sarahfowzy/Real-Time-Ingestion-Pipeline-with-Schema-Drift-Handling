@@ -1,0 +1,6 @@
+{
+  "name": "StreamForge — Real-Time Ingestion Pipeline",
+  "description": "Streaming IoT telemetry ingestion pipeline with schema registry, drift detection, payload normalization, micro-batch lakehouse sink, and dead-letter monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
